@@ -1,0 +1,11 @@
+# Telegram Bot - Ob-havo Bot uchun kerakli kutubxonalar
+# O'rnatish: pip install -r requirements.txt
+
+# Asosiy kutubxonalar
+aiogram==3.15.0
+requests==2.31.0
+python-dotenv==1.0.0
+
+# Qo'shimcha (ixtiyoriy)
+aiohttp==3.9.1
+asyncio==3.4.3

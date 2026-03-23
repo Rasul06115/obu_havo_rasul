@@ -1,0 +1,2 @@
+BOT_TOKEN=bu_yerga_bot_tokeningizni_yozing
+WEATHER_API_KEY=bu_yerga_openweathermap_api_kalitingizni_yozing
