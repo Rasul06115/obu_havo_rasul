@@ -9,3 +9,4 @@ python-dotenv==1.0.0
 # Qo'shimcha (ixtiyoriy)
 aiohttp==3.9.1
 asyncio==3.4.3
+
